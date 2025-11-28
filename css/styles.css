@@ -1,0 +1,163 @@
+.navbar-brand img {
+  width: 60px;
+}
+body {
+  width: 100%;
+}
+
+header {
+  background-color: #0d6efd;
+  max-width: auto;
+  margin: auto;
+}
+nav {
+  max-width: 80%;
+  margin: auto;
+}
+
+.login {
+  max-width: 80%;
+  margin: auto;
+}
+
+.form-nav-bar {
+  max-width: auto !important;
+  margin: auto;
+}
+
+form {
+  max-width: 700px;
+  margin: 0px;
+}
+
+.check-icon {
+  color: #fff;
+  font-size: 18px;
+  margin-right: 5px;
+}
+.icon-user{
+  color: #fff;
+  font-size: 30px;
+  margin-right: 5px;
+}
+
+.icon{
+  color: #0d6efd;
+  margin-right: 5px;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  #home-link {
+    display: none;
+  }
+}
+
+.form-index {
+  max-width: none;
+  margin: 0px !important;
+}
+
+.link-sem-cor {
+  color: inherit !important;
+  text-decoration: none !important;
+}
+
+h1 {
+  padding: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.fixarFooter {
+  width: 100%;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+
+.mb-3 img{
+  max-width: 150px;
+}
+#empty-list-text{
+  font-size: 20px;
+}
+
+
+.notification {
+    position: fixed;
+    top: 150px;
+    right: -300px; 
+    width: 350px;
+    padding: 12px 16px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+    z-index: 9999;
+    transition: right 0.5s ease, opacity 0.5s ease;
+}
+.notification.show {
+    right: 20px; /
+}
+
+.section{
+  width: 1093px;
+  height: 625px !important;
+  flex-shrink: 0;
+}
+
+.d-flex{
+    display: flex !important;
+    justify-content: center;
+}
+
+
+/* Sidebar */
+.sidebar {
+  background-color: #0d6efd;
+  color: #fff;
+  height: 100vh;
+  padding: 2rem 1rem;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 220px;
+}
+
+.sidebar .logo {
+  text-align: center;
+}
+
+.sidebar nav a {
+  display: block;
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.5rem;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* Main Content */
+.main-content {
+  margin-left: 240px;
+  padding: 2rem;
+  background-color: #f5f7fa;
+  min-height: 100vh;
+}
+
+.content-wrapper {
+  max-width: auto;
+  margin: 0 auto;
+}
+
+
+
+
+
